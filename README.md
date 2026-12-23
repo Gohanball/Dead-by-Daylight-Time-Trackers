@@ -27,7 +27,6 @@ Installation
 - Download the latest release or ZIP package.
 - Extract the ZIP file.
 - Open the extracted folder.
-- Open the dist folder.
 - Open the DBD Timer Tracker folder.
 - Run DBD Timer Tracker.exe.
 The application should launch automatically.
@@ -41,7 +40,5 @@ Dead by Daylight and all associated trademarks belong to their respective owners
 License
 
 See the LICENSE file for information regarding the use, modification, and distribution of this application.
-
-Made for the Dead by Daylight community.
 
 Created by Gohan
