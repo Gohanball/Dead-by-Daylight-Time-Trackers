@@ -38,22 +38,6 @@ Run DBD Timer Tracker.exe (if using the packaged version).
 
 The application should launch automatically.
 
-Option 2: Run Using Python
-
-If you want to run the application using Python:
-
-Usage
-
-Launch DBD Timer Tracker.
-
-Select the killer timer you want to use.
-
-Start the timer when required during your match.
-
-Use the available controls to pause, reset, or manage the timer.
-
-Open the display overlay if you want a separate timer display.
-
 Updates
 
 The application may receive updates containing:
