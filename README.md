@@ -1,4 +1,4 @@
-# Dead-by-Daylight-Time-Trackers
+# Dead by Daylight Time Tracker
 A custom built DBD time tracker to track not only Lich's spells, but also Perks from both Survivor and Killer that are of high usage or can be used in different situations.
 To be used by players that want to be able to track a killer's cooldowns on perks or powers including survivor countdowns.
 
