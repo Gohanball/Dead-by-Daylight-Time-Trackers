@@ -27,7 +27,6 @@ Installation
 - Download the latest release or ZIP package.
 - Extract the ZIP file.
 - Open the extracted folder.
-- Open the DBD Timer Tracker folder.
 - Run DBD Timer Tracker.exe.
 The application should launch automatically.
 
