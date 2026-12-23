@@ -30,7 +30,6 @@ Note: The available timers and functionality depend on the current application v
 
 Installation
 
-Option 1: Download the Application
 Download the latest release or ZIP package.
 Extract the ZIP file.
 Open the extracted folder.
